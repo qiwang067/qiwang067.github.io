@@ -178,6 +178,91 @@ table.imgtable td.profile-details {
 .education-history img {
   object-fit: contain;
 }
+
+.books-heading {
+  scroll-margin-top: 62px;
+  margin: 0 0 0.65em;
+  padding: 0;
+  color: inherit;
+  font-size: 1rem;
+  line-height: 1.3;
+}
+.book-list {
+  display: grid;
+  gap: 12px;
+  max-width: calc(100vw - 28px);
+  margin: 0 0 0.8em;
+  padding: 0;
+  list-style: none;
+}
+.book-entry {
+  display: flex;
+  align-items: flex-start;
+  gap: clamp(12px, 2vw, 20px);
+  margin: 0;
+  padding: clamp(12px, 1.7vw, 18px);
+  border: 1px solid #dce4ee;
+  border-radius: 10px;
+}
+.book-thumbnail {
+  flex: 0 0 clamp(72px, 14vw, 104px);
+}
+.book-thumbnail:hover {
+  border-bottom: 0;
+}
+.book-thumbnail img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+.book-details {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.book-details h4 {
+  margin: 0 0 4px;
+  color: #1d3658;
+  font-size: 1.05rem;
+  line-height: 1.3;
+}
+.book-details p {
+  margin: 0 0 6px;
+  font-size: 0.875rem;
+  line-height: 1.45;
+}
+.book-meta,
+.book-authors {
+  color: #526278;
+}
+.book-awards {
+  color: #a32626;
+  font-weight: bold;
+}
+.book-awards a:link,
+.book-awards a:visited {
+  color: inherit;
+  text-decoration: underline;
+}
+.book-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 8px;
+}
+.book-links a {
+  padding: 3px 8px;
+  border: 1px solid #d7e0ed;
+  border-radius: 5px;
+  background: #f6f8fb;
+  color: #224b8d;
+  font-size: 0.8125rem;
+  line-height: 1.35;
+}
+.book-links a:hover {
+  border-color: #aabed8;
+  background: #edf3fa;
+}
 </style>
 </head>
  
@@ -449,51 +534,69 @@ I work in the field of Reinforcement learning, Computer vision, Deep learning, a
 </ul>
 </font>
 
-<p><b>Books</b></p>
-<font size="3"> 
-<ul>
-
-<p style="text-indent: -2.5rem;margin-left: 0rem;">
-        <span>[3] <b>Qi Wang</b>, Yiyuan Yang, Ji Jiang, 
-        'LeeDL-Tutorial' <a href= "./Files/Wang_2024_apple.png" target="_blank" style="color:#224B8D">(深度学习详解)</a>, Posts & Telecom Press, 2024. <b><font color="#BB2222">(Influential New Book of the 2024 in PTP <a href= "https://www.epubit.com/" target="_blank" style="color:#BB2222">Epubit</a>, 2024 Jingdong Top 100 Books, <a href= "./Files/2025_leedl_cctv.jpg" target="_blank" style="color:#BB2222">Reported by China Central Television/CCTV</a>)</font></b>. 
-
-        [<a href= "https://github.com/datawhalechina/leedl-tutorial" target="_blank" style="color:#224B8D">GitHub Repo</a>]
-        [<a href= "https://github.com/datawhalechina/leedl-tutorial/releases" target="_blank" style="color:#224B8D">E-book</a>]
-        [<a href= "https://book.douban.com/subject/36997460/" target="_blank" style="color:#224B8D">Douban</a>]
-        [<a href= "https://product.dangdang.com/29766946.html" target="_blank" style="color:#224B8D">Dangdang</a>] 
-        [<a href= "https://item.jd.com/14245179.html" target="_blank" style="color:#224B8D">Jingdong</a>]
-        [<a href= "https://tv.cctv.com/2025/01/10/VIDEY0OQy9KfmQBhAQeCRYeJ250110.shtml" target="_blank" style="color:#224B8D">CCTV Video Report</a>]
-        [<a href= "./Files/2025_jingdong_trophy.jpg" target="_blank" style="color:#224B8D">Trophy</a>]
-        </span>
-</p>
-
-<p style="text-indent: -2.5rem;margin-left: 0rem;">
-<span>[2] Yang Li, <b>Qi Wang</b>, Junjun Liu, Chen Li, 'A Practical Guide to Getting Started with Deep Reinforcement Learning', 2024. (Preprint,  <b><font color="#BB2222">Officially Recommended by Hugging Face</font></b>).
-[<a href= "https://mp.weixin.qq.com/s/w99dQXk8dDoXDYLcE2F0ww" target="_blank" style="color:#224B8D">WeChat</a>]
-[<a href= "https://zhuanlan.zhihu.com/p/679225337" target="_blank" style="color:#224B8D">ZhiHu</a>]
-[<a href= "https://www.bilibili.com/read/cv29742414/?spm_id_from=333.999.0.0" target="_blank" style="color:#224B8D">Bilibili</a>]
-[<a href= "https://www.xiaohongshu.com/explore/65a91b9c000000002b010a68" target="_blank" style="color:#224B8D">XiaoHongShu</a>]
-</span> 
-</p>    
-
-<p style="text-indent: -2.5rem;margin-left: 0rem;">
-<span>[1] <b>Qi Wang</b>, <a href="https://yyysjz1997.github.io/" target="_blank" style="color:#224B8D"> Yiyuan Yang</a>, Ji Jiang, 'Easy RL: Reinforcement Learning Tutorial' <a href= "./Files/Wang_2022_mougu.png" target="_blank" style="color:#224B8D">(Easy RL：强化学习教程)</a>, Posts & Telecom Press, 2022. <b><font color="#BB2222">(Excellent book for 2022 Q1th in PTP, Bestselling New Book of the 2022 in PTP <a href= "https://www.epubit.com/" target="_blank" style="color:#BB2222">Epubit</a>, <a href= "./Files/2024_easyrl_zjstv.jpg" target="_blank" style="color:#BB2222">Reported by Zhejiang Satellite TV/浙江卫视</a>)</font></b>. This book is  recommended by many famous reinforcement learning experts, such as 
-<a href= "https://speech.ee.ntu.edu.tw/~hylee/index.php" target="_blank" style="color:#224B8D">Hung-yi Lee</a> (Professor at Taiwan University), 
-<a href= "http://www.svm.tsinghua.edu.cn/essay/80/1812.html" target="_blank" style="color:#224B8D">Shengbo Li</a> (Professor at Tsinghua University), 
-<a href= "http://www0.cs.ucl.ac.uk/staff/Jun.Wang/" target="_blank" style="color:#224B8D">Jun Wang</a> (Professor at UCL), 
-<a href= "https://boleizhou.github.io/" target="_blank" style="color:#224B8D">Bolei Zhou</a> (Assistant Professor at UCLA), etc.  
-
-[<a href= "https://github.com/datawhalechina/easy-rl" target="_blank" style="color:#224B8D">GitHub Repo</a>]
-[<a href= "https://datawhalechina.github.io/easy-rl" target="_blank" style="color:#224B8D">Online version</a>]
-[<a href= "https://github.com/datawhalechina/easy-rl/releases" target="_blank" style="color:#224B8D">E-book</a>]
-[<a href= "https://book.douban.com/subject/35781275" target="_blank" style="color:#224B8D">Douban</a>]
-[<a href= "https://detail.tmall.com/item.htm?spm=a230r.1.14.63.73f8bf5d3pzHU3&id=669396714456&ns=1&abbucket=17" target="_blank" style="color:#224B8D">Taobao</a>] 
-[<a href= "http://product.dangdang.com/29374163.html" target="_blank" style="color:#224B8D">Dangdang</a>] 
-[<a href= "https://item.jd.com/13075567.html" target="_blank" style="color:#224B8D">Jingdong</a>]
-</span>
-</p>
+<h3 id="books" class="books-heading">Books</h3>
+<ul class="book-list" aria-labelledby="books" role="list">
+  <li class="book-entry">
+    <a class="book-thumbnail" href="./Files/Wang_2024_apple.png" target="_blank" rel="noopener">
+      <img src="./Files/Wang_2024_apple.png" alt="LeeDL-Tutorial book cover" width="614" height="758" loading="lazy" />
+    </a>
+    <div class="book-details">
+      <h4>LeeDL-Tutorial</h4>
+      <p class="book-meta"><a href="./Files/Wang_2024_apple.png" target="_blank" rel="noopener">深度学习详解</a> · Posts &amp; Telecom Press, 2024</p>
+      <p class="book-authors"><strong>Qi Wang</strong>, Yiyuan Yang, Ji Jiang</p>
+      <p class="book-awards">Influential New Book of the 2024 in PTP <a href="https://www.epubit.com/" target="_blank" rel="noopener">Epubit</a> · 2024 Jingdong Top 100 Books · <a href="./Files/2025_leedl_cctv.jpg" target="_blank" rel="noopener">Reported by China Central Television/CCTV</a></p>
+      <div class="book-links">
+        <a href="https://github.com/datawhalechina/leedl-tutorial" target="_blank" rel="noopener">GitHub Repo</a>
+        <a href="https://github.com/datawhalechina/leedl-tutorial/releases" target="_blank" rel="noopener">E-book</a>
+        <a href="https://book.douban.com/subject/36997460/" target="_blank" rel="noopener">Douban</a>
+        <a href="https://product.dangdang.com/29766946.html" target="_blank" rel="noopener">Dangdang</a>
+        <a href="https://item.jd.com/14245179.html" target="_blank" rel="noopener">Jingdong</a>
+        <a href="https://tv.cctv.com/2025/01/10/VIDEY0OQy9KfmQBhAQeCRYeJ250110.shtml" target="_blank" rel="noopener">CCTV Video Report</a>
+        <a href="./Files/2025_jingdong_trophy.jpg" target="_blank" rel="noopener">Trophy</a>
+      </div>
+    </div>
+  </li>
+  <li class="book-entry">
+    <a class="book-thumbnail" href="./Files/Wang_2022_mougu.png" target="_blank" rel="noopener">
+      <img src="./Files/Wang_2022_mougu.png" alt="Easy-RL book cover" width="2064" height="2624" loading="lazy" />
+    </a>
+    <div class="book-details">
+      <h4>Easy RL: Reinforcement Learning Tutorial</h4>
+      <p class="book-meta"><a href="./Files/Wang_2022_mougu.png" target="_blank" rel="noopener">Easy RL：强化学习教程</a> · Posts &amp; Telecom Press, 2022</p>
+      <p class="book-authors"><strong>Qi Wang</strong>, <a href="https://yyysjz1997.github.io/" target="_blank" rel="noopener">Yiyuan Yang</a>, Ji Jiang</p>
+      <p class="book-awards">Excellent book for 2022 Q1th in PTP · Bestselling New Book of the 2022 in PTP <a href="https://www.epubit.com/" target="_blank" rel="noopener">Epubit</a> · <a href="./Files/2024_easyrl_zjstv.jpg" target="_blank" rel="noopener">Reported by Zhejiang Satellite TV/浙江卫视</a></p>
+      <p>This book is recommended by many famous reinforcement learning experts, such as
+        <a href="https://speech.ee.ntu.edu.tw/~hylee/index.php" target="_blank" rel="noopener">Hung-yi Lee</a> (Professor at Taiwan University),
+        <a href="http://www.svm.tsinghua.edu.cn/essay/80/1812.html" target="_blank" rel="noopener">Shengbo Li</a> (Professor at Tsinghua University),
+        <a href="http://www0.cs.ucl.ac.uk/staff/Jun.Wang/" target="_blank" rel="noopener">Jun Wang</a> (Professor at UCL),
+        <a href="https://boleizhou.github.io/" target="_blank" rel="noopener">Bolei Zhou</a> (Assistant Professor at UCLA), etc.
+      </p>
+      <div class="book-links">
+        <a href="https://github.com/datawhalechina/easy-rl" target="_blank" rel="noopener">GitHub Repo</a>
+        <a href="https://datawhalechina.github.io/easy-rl" target="_blank" rel="noopener">Online version</a>
+        <a href="https://github.com/datawhalechina/easy-rl/releases" target="_blank" rel="noopener">E-book</a>
+        <a href="https://book.douban.com/subject/35781275" target="_blank" rel="noopener">Douban</a>
+        <a href="https://detail.tmall.com/item.htm?spm=a230r.1.14.63.73f8bf5d3pzHU3&amp;id=669396714456&amp;ns=1&amp;abbucket=17" target="_blank" rel="noopener">Taobao</a>
+        <a href="http://product.dangdang.com/29374163.html" target="_blank" rel="noopener">Dangdang</a>
+        <a href="https://item.jd.com/13075567.html" target="_blank" rel="noopener">Jingdong</a>
+      </div>
+    </div>
+  </li>
+  <li class="book-entry">
+    <div class="book-details">
+      <h4>A Practical Guide to Getting Started with Deep Reinforcement Learning</h4>
+      <p class="book-meta">Preprint · 2024</p>
+      <p class="book-authors">Yang Li, <strong>Qi Wang</strong>, Junjun Liu, Chen Li</p>
+      <p class="book-awards">Officially Recommended by Hugging Face</p>
+      <div class="book-links">
+        <a href="https://mp.weixin.qq.com/s/w99dQXk8dDoXDYLcE2F0ww" target="_blank" rel="noopener">WeChat</a>
+        <a href="https://zhuanlan.zhihu.com/p/679225337" target="_blank" rel="noopener">ZhiHu</a>
+        <a href="https://www.bilibili.com/read/cv29742414/?spm_id_from=333.999.0.0" target="_blank" rel="noopener">Bilibili</a>
+        <a href="https://www.xiaohongshu.com/explore/65a91b9c000000002b010a68" target="_blank" rel="noopener">XiaoHongShu</a>
+      </div>
+    </div>
+  </li>
 </ul>
-</font>
 
 
 <!-- <p><b>Workshops, Posters and Others</b>: </p>
