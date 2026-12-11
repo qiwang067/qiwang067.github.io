@@ -198,11 +198,13 @@ table.imgtable td.profile-details {
 .book-citations {
   margin: 0 0 0.8em;
   padding-inline-start: 2.5rem;
+  list-style: none;
 }
 .book-citations li {
   margin-bottom: 0.45em;
+  text-indent: -2.5rem;
 }
-.book-citations li::marker {
+.book-citations li::before {
   content: "[" counter(list-item) "] ";
 }
 .book-entry {
@@ -593,7 +595,7 @@ I work in the field of Reinforcement learning, Computer vision, Deep learning, a
     </div>
   </li>
 </ul>
-<ol class="book-citations" aria-labelledby="books" reversed>
+<ol class="book-citations" role="list" aria-labelledby="books" reversed start="3">
   <li id="generative-ai-book">
     <strong>Qi Wang</strong>, Xiaoling Tao, Zhimin Zhao (eds.), Fei Xie, Jingqi Kang, Yiyuan Yang (associate eds.), 'Generative Artificial Intelligence', Tsinghua University Press, 2026.
   </li>
