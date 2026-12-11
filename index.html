@@ -196,10 +196,12 @@ table.imgtable td.profile-details {
   list-style: none;
 }
 .book-entry {
+  margin: 0;
+}
+.book-entry-with-cover {
   display: flex;
   align-items: flex-start;
   gap: clamp(12px, 2vw, 20px);
-  margin: 0;
   padding: clamp(12px, 1.7vw, 18px);
   border: 1px solid #dce4ee;
   border-radius: 10px;
@@ -536,7 +538,7 @@ I work in the field of Reinforcement learning, Computer vision, Deep learning, a
 
 <h3 id="books" class="books-heading">Books</h3>
 <ul class="book-list" aria-labelledby="books" role="list">
-  <li class="book-entry">
+  <li class="book-entry book-entry-with-cover">
     <a class="book-thumbnail" href="./Files/Wang_2024_apple.png" target="_blank" rel="noopener">
       <img src="./Files/Wang_2024_apple.png" alt="LeeDL-Tutorial book cover" width="614" height="758" loading="lazy" />
     </a>
@@ -556,7 +558,7 @@ I work in the field of Reinforcement learning, Computer vision, Deep learning, a
       </div>
     </div>
   </li>
-  <li class="book-entry">
+  <li class="book-entry book-entry-with-cover">
     <a class="book-thumbnail" href="./Files/Wang_2022_mougu.png" target="_blank" rel="noopener">
       <img src="./Files/Wang_2022_mougu.png" alt="Easy-RL book cover" width="2064" height="2624" loading="lazy" />
     </a>
