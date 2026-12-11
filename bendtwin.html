@@ -139,7 +139,60 @@
         </tbody></table>
       </div>
       <p class="metric-note">↓ Lower is better. ↑ Higher is better. CD: Chamfer distance; Track: tracking error. Values reproduced from Table 1 of the paper.</p>
-      <div class="ablation"><span class="eyebrow">Dense → sparse</span><h3>Fewer nodes, with bending constraints.</h3><p>Matched-graph ablations test sampling ratios of 0.1 and 0.05. BendTwin improves on the axial-only baseline as connectivity is reduced. A separate experiment removes all interior nodes to examine a surface-only physical representation.</p><a href="https://arxiv.org/html/2608.06164v1#S3.SS3" target="_blank" rel="noopener noreferrer">Read the ablation studies <span aria-hidden="true">↗</span></a></div>
+      <div class="ablation" id="downsampling-results">
+        <span class="eyebrow">Dense → sparse</span>
+        <h3>Fewer nodes, with bending constraints.</h3>
+        <p>Matched-graph ablations test sampling ratios of 0.1 and 0.05. BendTwin improves on the axial-only baseline as connectivity is reduced. A separate experiment removes all interior nodes to examine a surface-only physical representation.</p>
+        <div class="table-scroll" tabindex="0" role="region" aria-labelledby="downsampling-caption">
+          <table class="ablation-table">
+            <caption id="downsampling-caption">Physical-graph downsampling</caption>
+            <colgroup span="2"></colgroup>
+            <colgroup class="metric-group" span="6"></colgroup>
+            <colgroup class="metric-group" span="6"></colgroup>
+            <thead>
+              <tr>
+                <th scope="col" rowspan="2">Sampling ratio <var>r</var></th>
+                <th scope="col" rowspan="2">Model</th>
+                <th scope="colgroup" colspan="6">Reconstruction &amp; Re-simulation</th>
+                <th scope="colgroup" colspan="6">Future Prediction</th>
+              </tr>
+              <tr>
+                <th scope="col">CD ↓</th><th scope="col">Track ↓</th><th scope="col">IoU (%) ↑</th>
+                <th scope="col">PSNR ↑</th><th scope="col">SSIM ↑</th><th scope="col">LPIPS ↓</th>
+                <th scope="col">CD ↓</th><th scope="col">Track ↓</th><th scope="col">IoU (%) ↑</th>
+                <th scope="col">PSNR ↑</th><th scope="col">SSIM ↑</th><th scope="col">LPIPS ↓</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="rowgroup" rowspan="2">0.05</th>
+                <th scope="row">PhysTwin</th>
+                <td>0.0139</td><td>0.0175</td><td>72.2</td><td>26.926</td><td>0.958</td><td>0.0309</td>
+                <td>0.0216</td><td>0.0241</td><td>60.8</td><td>25.276</td><td>0.953</td><td>0.0476</td>
+              </tr>
+              <tr class="ours">
+                <th scope="row">BendTwin <span>Ours</span></th>
+                <td>0.0102</td><td>0.0130</td><td>77.2</td><td>27.996</td><td>0.961</td><td>0.0262</td>
+                <td>0.0176</td><td>0.0202</td><td>67.8</td><td>26.417</td><td>0.955</td><td>0.0411</td>
+              </tr>
+            </tbody>
+            <tbody>
+              <tr>
+                <th scope="rowgroup" rowspan="2">0.1</th>
+                <th scope="row">PhysTwin</th>
+                <td>0.0088</td><td>0.0120</td><td>78.2</td><td>28.105</td><td>0.962</td><td>0.0245</td>
+                <td>0.0150</td><td>0.0198</td><td>66.6</td><td>26.116</td><td>0.955</td><td>0.0409</td>
+              </tr>
+              <tr class="ours">
+                <th scope="row">BendTwin <span>Ours</span></th>
+                <td>0.0079</td><td>0.0107</td><td>79.7</td><td>28.552</td><td>0.963</td><td>0.0222</td>
+                <td>0.0139</td><td>0.0181</td><td>69.1</td><td>26.620</td><td>0.957</td><td>0.0362</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <a href="https://arxiv.org/html/2608.06164v1#S3.SS3" target="_blank" rel="noopener noreferrer">Read the ablation studies <span aria-hidden="true">↗</span></a>
+      </div>
     </section>
 
     <section class="chapter panel citation-chapter" id="BibTeX" aria-labelledby="citation-title">

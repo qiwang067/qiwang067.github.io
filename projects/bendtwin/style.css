@@ -106,6 +106,29 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}a,button{transition:none}}
 @media print{body{background:white}.site-header,.skip-link,.resource-links,.copy-button,.copy-status{display:none}.page-shell{width:100%;margin:0}.panel{box-shadow:none}.hero{grid-template-columns:1fr;padding:20px}.specimen{display:none}.chapter{margin-top:35px;padding:30px 20px}.table-scroll,pre{overflow:visible}pre{white-space:pre-wrap}.site-footer{width:100%}}
 
+.ablation-table th,
+.ablation-table td {
+  padding-inline: 9px;
+}
+
+.ablation-table th {
+  text-align: right;
+}
+
+.ablation-table th[scope="row"],
+.ablation-table th[scope="col"][rowspan] {
+  text-align: left;
+}
+
+.ablation-table th[scope="colgroup"],
+.ablation-table th[scope="rowgroup"] {
+  text-align: center;
+}
+
+.ablation-table .metric-group {
+  border-inline-start: 1px solid var(--line);
+}
+
 /* Related research navigation */
 .more-research { position: relative; }
 .more-research summary {
