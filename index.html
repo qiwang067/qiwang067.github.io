@@ -195,6 +195,16 @@ table.imgtable td.profile-details {
   padding: 0;
   list-style: none;
 }
+.book-citations {
+  margin: 0 0 0.8em;
+  padding-inline-start: 2.5rem;
+}
+.book-citations li {
+  margin-bottom: 0.45em;
+}
+.book-citations li::marker {
+  content: "[" counter(list-item) "] ";
+}
 .book-entry {
   display: flex;
   align-items: flex-start;
@@ -582,43 +592,24 @@ I work in the field of Reinforcement learning, Computer vision, Deep learning, a
       </div>
     </div>
   </li>
-  <li class="book-entry" id="generative-ai-book">
-    <div class="book-details">
-      <h4>Generative Artificial Intelligence</h4>
-      <p class="book-meta">Tsinghua University Press · 2026</p>
-      <p class="book-authors">Editors: <strong>Qi Wang</strong>, Xiaoling Tao, Zhimin Zhao</p>
-      <p class="book-authors">Associate Editors: Fei Xie, Jingqi Kang, Yiyuan Yang</p>
-      <div class="book-links">
-        <a href="https://www.sanmin.com.tw/product/index/015861491" target="_blank" rel="noopener">Book details</a>
-      </div>
-    </div>
-  </li>
-  <li class="book-entry" id="reinforcement-learning-book">
-    <div class="book-details">
-      <h4>Reinforcement Learning</h4>
-      <p class="book-meta">Tsinghua University Press · 2026</p>
-      <p class="book-authors">Editors: <strong>Qi Wang</strong>, Xiaoling Tao, Yuan Pu</p>
-      <p class="book-authors">Associate Editors: Zhenjie Yang, Yiyuan Yang, Guozheng Ma</p>
-      <div class="book-links">
-        <a href="https://www.tenlong.com.tw/products/9787302720744" target="_blank" rel="noopener">Book details</a>
-      </div>
-    </div>
-  </li>
-  <li class="book-entry">
-    <div class="book-details">
-      <h4>A Practical Guide to Getting Started with Deep Reinforcement Learning</h4>
-      <p class="book-meta">Preprint · 2024</p>
-      <p class="book-authors">Yang Li, <strong>Qi Wang</strong>, Junjun Liu, Chen Li</p>
-      <p class="book-awards">Officially Recommended by Hugging Face</p>
-      <div class="book-links">
-        <a href="https://mp.weixin.qq.com/s/w99dQXk8dDoXDYLcE2F0ww" target="_blank" rel="noopener">WeChat</a>
-        <a href="https://zhuanlan.zhihu.com/p/679225337" target="_blank" rel="noopener">ZhiHu</a>
-        <a href="https://www.bilibili.com/read/cv29742414/?spm_id_from=333.999.0.0" target="_blank" rel="noopener">Bilibili</a>
-        <a href="https://www.xiaohongshu.com/explore/65a91b9c000000002b010a68" target="_blank" rel="noopener">XiaoHongShu</a>
-      </div>
-    </div>
-  </li>
 </ul>
+<ol class="book-citations" aria-labelledby="books">
+  <li id="generative-ai-book">
+    <strong>Qi Wang</strong>, Xiaoling Tao, Zhimin Zhao (eds.), Fei Xie, Jingqi Kang, Yiyuan Yang (associate eds.), 'Generative Artificial Intelligence', Tsinghua University Press, 2026.
+    [<a href="https://www.sanmin.com.tw/product/index/015861491" target="_blank" rel="noopener">Book details</a>]
+  </li>
+  <li id="reinforcement-learning-book">
+    <strong>Qi Wang</strong>, Xiaoling Tao, Yuan Pu (eds.), Zhenjie Yang, Yiyuan Yang, Guozheng Ma (associate eds.), 'Reinforcement Learning', Tsinghua University Press, 2026.
+    [<a href="https://www.tenlong.com.tw/products/9787302720744" target="_blank" rel="noopener">Book details</a>]
+  </li>
+  <li>
+    Yang Li, <strong>Qi Wang</strong>, Junjun Liu, Chen Li, 'A Practical Guide to Getting Started with Deep Reinforcement Learning', preprint, 2024. <strong class="book-awards">Officially Recommended by Hugging Face</strong>.
+    [<a href="https://mp.weixin.qq.com/s/w99dQXk8dDoXDYLcE2F0ww" target="_blank" rel="noopener">WeChat</a>]
+    [<a href="https://zhuanlan.zhihu.com/p/679225337" target="_blank" rel="noopener">ZhiHu</a>]
+    [<a href="https://www.bilibili.com/read/cv29742414/?spm_id_from=333.999.0.0" target="_blank" rel="noopener">Bilibili</a>]
+    [<a href="https://www.xiaohongshu.com/explore/65a91b9c000000002b010a68" target="_blank" rel="noopener">XiaoHongShu</a>]
+  </li>
+</ol>
 
 
 <!-- <p><b>Workshops, Posters and Others</b>: </p>
